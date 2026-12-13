@@ -4,7 +4,7 @@ Final-year student of **Multi-platform Applications Development (DAM)** at CIFP 
 
 I'm currently looking for an **Erasmus+ internship in software development** in Europe.
 
-## 🛠️ Tech stack
+## Tech stack
 
 - **Languages:** Java, JavaScript, TypeScript, SQL
 - **Frontend & mobile:** React, React Native (Expo)
@@ -12,7 +12,7 @@ I'm currently looking for an **Erasmus+ internship in software development** in 
 - **Systems:** Linux (Debian), Apache, Nginx, self-hosted home server on a Raspberry Pi
 - **Tools:** Git, GitHub, IntelliJ IDEA, AI-assisted development (Claude Code)
 
-##  What I'm working on
+## What I'm working on
 
 - A football quiz game in Java with my team, where I'm in charge of the **server and the API**
 - An AI-assisted workflow that goes from user stories to UI components
@@ -22,6 +22,6 @@ I'm currently looking for an **Erasmus+ internship in software development** in 
 
 Spanish (native) · Catalan (C1) · English (intermediate)
 
-## 📫 Contact
+## Contact
 
 - Email: gpalomarescerron@cifpfbmoll.eu
